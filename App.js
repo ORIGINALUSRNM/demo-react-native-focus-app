@@ -7,7 +7,7 @@ import { Focus } from './src/features/Focus';
 import { Timer } from './src/features/Timer';
 
 export default function App() {
-  const [currentSubject, setCurrentSubject] = useState('farting time');
+  const [currentSubject, setCurrentSubject] = useState('Meditate');
   return (
     <SafeAreaView style={styles.container}>
       {!currentSubject ? (
